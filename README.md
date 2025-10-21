@@ -1,2 +1,2 @@
 # EUVM
-EUVM
+we have completed the partial code upload. The file path for the network architecture code is  /basic/archs/euvm_arch.py. The full code will be updated later.
